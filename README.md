@@ -18,6 +18,11 @@ Notes:
 - Restrict `GOOGLE_MAPS_SERVER_KEY` to your server IPs and limit APIs to Places/Directions.
 - Restrict `GOOGLE_MAPS_BROWSER_KEY` by HTTP referrers (your domain) and limit APIs to Maps JavaScript.
 
+Create virutal environment (optional)
+```
+python -m venv venv
+```
+
 Install dependencies:
 
 ```
